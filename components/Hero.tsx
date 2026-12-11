@@ -70,13 +70,13 @@ export default function Hero() {
       </div>
 
       {/* ---------- RIGHT: photo ---------- */}
-      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-fill lg:aspect-[4/5] lg:max-h-[620px]">
+      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-fill">
         <Image
           src="/hero.jpg"
-          alt="CS Septic technician servicing a septic tank"
+          alt="CS Septic crew working beside a vacuum truck on a job site"
           fill
           preload
-          sizes="(min-width: 1024px) 50vw, 100vw"
+          sizes="(min-width: 1280px) 612px, (min-width: 1024px) 50vw, 100vw"
           className="object-cover"
         />
       </div>
