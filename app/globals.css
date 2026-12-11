@@ -1,26 +1,163 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* =========================================================
+   CS SEPTIC DESIGN SYSTEM
+   Fonts: Barlow Condensed (headings) + Barlow (body)
+   Colors: Practical UI roles on Tailwind zinc, brand = ink
+   Breakpoints: mobile < 768 · md (tablet) 768–1023 · lg (desktop) ≥ 1024
+   ========================================================= */
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* fonts (variables come from next/font in layout.tsx) */
+  --font-heading: var(--font-barlow-condensed), 'Arial Narrow', sans-serif;
+  --font-body: var(--font-barlow), system-ui, sans-serif;
+
+  /* light backgrounds (Practical UI roles, Tailwind zinc) */
+  --color-brand: var(--color-zinc-900); /* #18181b buttons, eyebrows, links */
+  --color-brand-hover: var(--color-zinc-700); /* #3f3f46 */
+  --color-strong: var(--color-zinc-900); /* #18181b headings */
+  --color-weak: var(--color-zinc-600); /* #52525b subtext + body */
+  --color-stroke-strong: var(--color-zinc-400); /* #a1a1aa input borders */
+  --color-stroke-weak: var(
+    --color-zinc-200
+  ); /* #e4e4e7 dividers, card borders */
+  --color-fill: var(--color-zinc-50); /* #fafafa tinted bands */
+  --color-background: var(--color-white); /* #ffffff */
+
+  /* dark backgrounds (footer, dark bands) */
+  --color-dark-background: var(--color-zinc-950); /* #09090b */
+  --color-dark-fill: var(--color-zinc-900); /* #18181b */
+  --color-dark-stroke-weak: var(--color-zinc-800); /* #27272a */
+  --color-dark-stroke-strong: var(--color-zinc-500); /* #71717a */
+  --color-dark-strong: var(--color-zinc-50); /* #fafafa */
+  --color-dark-weak: var(--color-zinc-300); /* #d4d4d8 */
+  --color-dark-brand: var(--color-white); /* buttons on dark */
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-padding-top: 80px;
+  }
+  body {
+    font-family: var(--font-body);
+    color: var(--color-weak);
+    background: var(--color-background);
+  }
+  h1,
+  h2,
+  h3 {
+    color: var(--color-strong);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ---------- type scale: mobile first, then md, then lg ---------- */
+@utility type-hero {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 48px;
+  line-height: 1;
+  @media (width >= 48rem) {
+    font-size: 60px;
+  }
+  @media (width >= 64rem) {
+    font-size: 72px;
+  }
+}
+@utility type-hero-sub {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.55;
+  @media (width >= 48rem) {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+}
+@utility type-h2 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 36px;
+  line-height: 1.11;
+  @media (width >= 48rem) {
+    font-size: 48px;
+    line-height: 1;
+  }
+}
+@utility type-h2-sub {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.55;
+}
+@utility type-h2c {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 30px;
+  line-height: 1.2;
+  @media (width >= 48rem) {
+    font-size: 36px;
+    line-height: 1.11;
+  }
+}
+@utility type-h2c-sub {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  @media (width >= 48rem) {
+    font-size: 18px;
+    line-height: 1.55;
+  }
+}
+@utility type-h3 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.33;
+}
+@utility type-h3-sub {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+}
+@utility type-eyebrow {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 2.6px;
+  text-transform: uppercase;
+}
+@utility type-lead {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.55;
+  @media (width >= 48rem) {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+}
+@utility type-body {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.55;
+}
+@utility type-body-sm {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+}
+@utility type-small {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.43;
+}
+@utility type-btn-cta {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.55;
+}
+@utility type-btn {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.43;
 }
