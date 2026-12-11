@@ -34,7 +34,7 @@ const POINTS = [
 
 export default function TrustStrip() {
   return (
-    <ul className="grid grid-cols-1 gap-5 py-8 md:grid-cols-3 md:gap-8 md:py-10">
+    <ul className="grid grid-cols-1 gap-5 pt-10 pb-14 md:grid-cols-3 md:gap-8 md:pt-12 md:pb-16">
       {POINTS.map(p => (
         <li key={p.title} className="flex items-start gap-4">
           <span className="grid size-11 shrink-0 place-items-center rounded-lg border border-stroke-weak bg-background text-strong">

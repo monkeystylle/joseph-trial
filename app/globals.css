@@ -21,7 +21,7 @@
   --color-stroke-weak: var(
     --color-zinc-200
   ); /* #e4e4e7 dividers, card borders */
-  --color-fill: var(--color-zinc-50); /* #fafafa tinted bands */
+  --color-fill: var(--color-zinc-100); /* #f4f4f5 tinted bands */
   --color-background: var(--color-white); /* #ffffff */
 
   /* dark backgrounds (footer, dark bands) */
