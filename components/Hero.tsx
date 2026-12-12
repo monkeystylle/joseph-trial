@@ -26,13 +26,13 @@ export default function Hero() {
         <div className="flex flex-wrap gap-3">
           <a
             href={PHONE_HREF}
-            className="type-btn-cta inline-flex w-full min-h-13 sm:w-auto items-center justify-center rounded-lg bg-brand px-7 text-white transition-colors duration-150 hover:bg-brand-hover focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-brand"
+            className="type-btn-cta inline-flex w-full min-h-13 sm:w-auto items-center justify-center rounded-lg bg-brand px-7 text-white shadow-[0_1px_2px_rgb(0_0_0/0.12)] transition-[background-color,transform,box-shadow] duration-150 ease-out hover:-translate-y-px active:translate-y-0 active:scale-[0.97] motion-reduce:transition-none motion-reduce:hover:translate-y-0 hover:bg-brand-hover hover:shadow-[0_2px_4px_rgb(0_0_0/0.12),0_6px_14px_-4px_rgb(0_0_0/0.25)] active:shadow-[0_1px_2px_rgb(0_0_0/0.12)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-brand"
           >
             Call {PHONE_DISPLAY}
           </a>
           <a
             href="#estimate"
-            className="type-btn-cta inline-flex w-full min-h-13 sm:w-auto items-center justify-center rounded-lg border border-stroke-strong bg-background px-7 text-strong transition-colors duration-150 hover:bg-fill focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-brand"
+            className="type-btn-cta inline-flex w-full min-h-13 sm:w-auto items-center justify-center rounded-lg border border-stroke-strong bg-background px-7 text-strong shadow-[0_1px_2px_rgb(0_0_0/0.06)] transition-[background-color,transform,box-shadow] duration-150 ease-out hover:-translate-y-px active:translate-y-0 active:scale-[0.97] motion-reduce:transition-none motion-reduce:hover:translate-y-0 hover:bg-fill hover:shadow-[0_2px_4px_rgb(0_0_0/0.06),0_6px_14px_-4px_rgb(0_0_0/0.14)] active:shadow-[0_1px_2px_rgb(0_0_0/0.06)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-brand"
           >
             Get a Free Estimate
           </a>
