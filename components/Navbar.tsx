@@ -7,14 +7,8 @@ import Link from 'next/link';
 const PHONE_DISPLAY = '(555) 010-0123';
 const PHONE_HREF = 'tel:+15550100123';
 
-// No inner pages yet: Services and Contact jump to sections, the rest are placeholders
-const NAV_LINKS = [
-  { label: 'Home', href: '/' },
-  { label: 'Services', href: '/#services' },
-  { label: 'Service Area', href: '#' },
-  { label: 'About', href: '#' },
-  { label: 'Contact', href: '/#estimate' },
-];
+// Demo: only the home page exists, so menu links are placeholders that do nothing
+const NAV_LINKS = ['Home', 'Services', 'Service Area', 'About', 'Contact'];
 
 // Raised = small, sharp shadow (top of page). Overlay = bigger, softer (after scrolling).
 const RAISED = 'shadow-[0_1px_0_rgb(0_0_0/0.05),0_1px_3px_rgb(0_0_0/0.06)]';
@@ -79,15 +73,16 @@ export default function Navbar() {
 
           <nav aria-label="Main" className="hidden lg:block">
             <ul className="flex items-center gap-1">
-              {NAV_LINKS.map((l, i) => (
-                <li key={l.label}>
-                  <Link
-                    href={l.href}
+              {NAV_LINKS.map((label, i) => (
+                <li key={label}>
+                  <a
+                    href="#"
+                    onClick={e => e.preventDefault()}
                     aria-current={i === 0 ? 'page' : undefined}
                     className="relative inline-flex min-h-11 items-center rounded-lg px-3 text-base font-semibold whitespace-nowrap text-weak transition-colors duration-150 ease-out hover:bg-fill hover:text-strong focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand aria-[current=page]:text-strong aria-[current=page]:after:absolute aria-[current=page]:after:inset-x-3 aria-[current=page]:after:bottom-1.5 aria-[current=page]:after:h-0.5 aria-[current=page]:after:rounded-full aria-[current=page]:after:bg-brand"
                   >
-                    {l.label}
-                  </Link>
+                    {label}
+                  </a>
                 </li>
               ))}
             </ul>
@@ -161,16 +156,16 @@ export default function Navbar() {
           className={`absolute top-[calc(100%+8px)] right-0 w-[min(320px,calc(100vw-32px))] origin-top-right rounded-2xl bg-background p-2 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_4px_12px_-2px_rgb(0_0_0/0.08),0_16px_32px_-8px_rgb(0_0_0/0.16)] transition-[opacity,transform] duration-150 ease-out motion-reduce:transition-none lg:hidden ${menuOpen ? 'scale-100 opacity-100' : 'pointer-events-none -translate-y-1 scale-[0.96] opacity-0'}`}
         >
           <ul className="grid">
-            {NAV_LINKS.map((l, i) => (
-              <li key={l.label}>
-                <Link
-                  href={l.href}
-                  onClick={() => setMenuOpen(false)}
+            {NAV_LINKS.map((label, i) => (
+              <li key={label}>
+                <a
+                  href="#"
+                  onClick={e => e.preventDefault()}
                   aria-current={i === 0 ? 'page' : undefined}
                   className="flex min-h-12 items-center rounded-lg px-3 text-base font-semibold text-weak hover:bg-fill hover:text-strong focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand aria-[current=page]:bg-fill aria-[current=page]:text-strong"
                 >
-                  {l.label}
-                </Link>
+                  {label}
+                </a>
               </li>
             ))}
           </ul>
