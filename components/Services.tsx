@@ -73,7 +73,7 @@ export default function Services() {
                   alt={s.alt}
                   fill
                   sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover"
+                  className="object-cover grayscale transition-[filter] duration-300 ease-out group-hover:grayscale-0 group-focus-visible:grayscale-0 motion-reduce:transition-none"
                 />
               </div>
               <h3 className="type-h3 mx-1.5 mb-2">{s.title}</h3>
