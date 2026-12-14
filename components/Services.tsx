@@ -43,7 +43,7 @@ const SERVICES = [
 
 export default function Services() {
   return (
-    <div className="flex flex-col gap-8 md:gap-12">
+    <div className="flex flex-col gap-10 md:gap-16">
       {/* ---------- Header: eyebrow + h2 left, subtext right ---------- */}
       <div className="grid grid-cols-1 items-end gap-4 md:grid-cols-2 md:gap-14">
         <div className="flex flex-col gap-3.5">
@@ -65,9 +65,9 @@ export default function Services() {
             {/* The whole card is one link */}
             <a
               href="#estimate"
-              className="group flex w-full flex-col rounded-3xl bg-background p-3.5 pb-6 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_1px_3px_rgb(0_0_0/0.06),0_4px_10px_-4px_rgb(0_0_0/0.06)] transition-[box-shadow,transform] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-[0_0_0_1px_rgb(0_0_0/0.09),0_2px_4px_rgb(0_0_0/0.07),0_12px_24px_-8px_rgb(0_0_0/0.14)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-brand active:translate-y-0 active:scale-[0.98] motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:active:scale-100"
+              className="group flex w-full flex-col rounded-[30px] bg-background p-5 pb-7 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_1px_3px_rgb(0_0_0/0.06),0_4px_10px_-4px_rgb(0_0_0/0.06)] transition-[box-shadow,transform] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-[0_0_0_1px_rgb(0_0_0/0.09),0_2px_4px_rgb(0_0_0/0.07),0_12px_24px_-8px_rgb(0_0_0/0.14)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-brand active:translate-y-0 active:scale-[0.98] motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:active:scale-100"
             >
-              {/* Photo: radius 10 = card 24 - padding 14, so corners stay even */}
+              {/* Photo: radius 10 = card 30 - padding 20, so corners stay even */}
               <div className="relative mb-5 aspect-[16/10] overflow-hidden rounded-[10px] bg-fill outline-1 -outline-offset-1 outline-black/10">
                 <Image
                   src={s.image}
